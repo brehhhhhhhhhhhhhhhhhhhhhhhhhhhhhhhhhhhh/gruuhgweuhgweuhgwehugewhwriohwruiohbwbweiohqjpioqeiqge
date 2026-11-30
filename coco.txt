@@ -137971,6 +137971,7 @@ eucaryotes
 eucaryotic
 eucaryots
 eucatropine
+eucentric
 eucephalous
 eucgia
 eucharis
@@ -283680,6 +283681,7 @@ oltipraz
 oltonde
 oltunna
 olutasidenib
+olvanil
 oly-beta-hydroxybutyrate
 oly-beta-hydroxybutyrates
 olycook
@@ -357659,6 +357661,8 @@ reorienting
 reorients
 reornament
 reos
+reossification
+reossifications
 reoutfit
 reoutfits
 reoutfitted
@@ -386372,7 +386376,6 @@ shizoku
 shizuoka
 shizzle
 shizzles
-shkmeruli
 shkotzim
 shkupetar
 shlemiehl
